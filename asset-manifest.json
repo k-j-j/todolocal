@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/github.com/todolocal/static/css/main.368c50bb.css",
+    "main.js": "/github.com/todolocal/static/js/main.98ee2449.js",
+    "static/js/453.6bb9f666.chunk.js": "/github.com/todolocal/static/js/453.6bb9f666.chunk.js",
+    "index.html": "/github.com/todolocal/index.html",
+    "main.368c50bb.css.map": "/github.com/todolocal/static/css/main.368c50bb.css.map",
+    "main.98ee2449.js.map": "/github.com/todolocal/static/js/main.98ee2449.js.map",
+    "453.6bb9f666.chunk.js.map": "/github.com/todolocal/static/js/453.6bb9f666.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.368c50bb.css",
+    "static/js/main.98ee2449.js"
+  ]
+}
